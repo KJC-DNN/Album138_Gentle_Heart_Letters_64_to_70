@@ -16,6 +16,13 @@ Seven prayer letters (64–70). Longing for holiness, living water, the Unchangi
 7. HOLY SPIRIT / பரிசுத்த ஆவியானவர்
 
 # Published:
-1. GitHub:
+1. GitHub: https://github.com/KJC-DNN/Album138_Gentle_Heart_Letters_64_to_70/releases/tag/138.0.0
 2. Archive: album-138-gentle-heart-letters-64-to-70-main-cover
 3. Zenodo: https://doi.org/10.5281/zenodo.25038169
+
+# Instrumental:
+## Published
+GitHub: https://github.com/KJC-DNN/Album138_Instrumentals_Gentle_Heart/releases/tag/138.0.0
+Archive: https://archive.org/details/album-138-instrumentals-gentle-heart-cover
+Zenodo: https://doi.org/10.5281/zenodo.25038169
+
