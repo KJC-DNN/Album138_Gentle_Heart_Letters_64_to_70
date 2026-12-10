@@ -22,7 +22,7 @@ Seven prayer letters (64–70). Longing for holiness, living water, the Unchangi
 
 # Instrumental:
 ## Published
-GitHub: https://github.com/KJC-DNN/Album138_Instrumentals_Gentle_Heart/releases/tag/138.0.0
-Archive: https://archive.org/details/album-138-instrumentals-gentle-heart-cover
-Zenodo: https://doi.org/10.5281/zenodo.25038169
+1. GitHub: https://github.com/KJC-DNN/Album138_Instrumentals_Gentle_Heart/releases/tag/138.0.0
+2. Archive: https://archive.org/details/album-138-instrumentals-gentle-heart-cover
+3. Zenodo: https://doi.org/10.5281/zenodo.25038169
 
